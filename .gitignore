@@ -1,0 +1,13 @@
+/bin/
+.vscode/
+
+.env
+.env.local
+node_modules/
+*.jks
+*.keystore
+*.apk
+*.class
+bin/
+.metadata/
+.claude/settings.local.json
